@@ -1,3 +1,4 @@
-We maintain a set of example CLI apps in our Github Organizaiton. They're all called `zapier-platform-example-app-X`, where X is a specific part of a CLI app that is highlighted. 
+Check out the following example applications to help you get started:
+https://github.com/zapier?utf8=%E2%9C%93&q=zapier-platform-example-app&type=&language=
 
-You can find them [here](https://github.com/zapier?utf8=%E2%9C%93&q=zapier-platform-example-app&type=&language=).
+To init a new app using one of these templates, use `zapier init . --template=X` (where x is one of the apps listed above).
