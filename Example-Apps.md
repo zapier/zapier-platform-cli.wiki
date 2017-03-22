@@ -4,7 +4,57 @@ In order to help ensure your success as a Zapier app developer, we've created a 
 * authentication methods
 * transpilers
 
-and more!
+...and more!
+
+----
+
+You can use them like this:
+
+### Resource Example App
+
+https://github.com/zapier/zapier-platform-example-app-resource - `zapier init . --template=resource`
+
+### Trigger Example App
+
+https://github.com/zapier/zapier-platform-example-app-trigger - `zapier init . --template=trigger`
+
+### Search Example App
+
+https://github.com/zapier/zapier-platform-example-app-search - `zapier init . --template=search`
+
+### Create Example App
+
+https://github.com/zapier/zapier-platform-example-app-create - `zapier init . --template=create`
+
+### Middleware Example App
+
+https://github.com/zapier/zapier-platform-example-app-middleware - `zapier init . --template=middleware`
+
+### Basic Auth Example App
+
+https://github.com/zapier/zapier-platform-example-app-basic-auth - `zapier init . --template=basic-auth`
+
+### Custom Auth Example App
+
+https://github.com/zapier/zapier-platform-example-app-custom-auth - `zapier init . --template=custom-auth`
+
+### OAuth2 Example App
+
+https://github.com/zapier/zapier-platform-example-app-oauth2 - `zapier init . --template=oauth2`
+
+### Session Auth Example App
+
+https://github.com/zapier/zapier-platform-example-app-session-auth - `zapier init . --template=session-auth`
+
+### Babel Example App
+
+https://github.com/zapier/zapier-platform-example-app-babel - `zapier init . --template=babel`
+
+### REST Hooks Example App
+
+https://github.com/zapier/zapier-platform-example-app-rest-hooks - `zapier init . --template=rest-hooks`
+
+---
 
 A full list can be found [here](https://github.com/zapier?utf8=%E2%9C%93&q=zapier-platform-example-app&type=&language=).
 
