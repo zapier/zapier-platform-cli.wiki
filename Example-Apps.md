@@ -54,6 +54,10 @@ https://github.com/zapier/zapier-platform-example-app-babel - `zapier init . --t
 
 https://github.com/zapier/zapier-platform-example-app-rest-hooks - `zapier init . --template=rest-hooks`
 
+### Files Example App
+
+https://github.com/zapier/zapier-platform-example-app-files - `zapier init . --template=files`
+
 ---
 
 A full list can be found [here](https://github.com/zapier?utf8=%E2%9C%93&q=zapier-platform-example-app&type=&language=).
