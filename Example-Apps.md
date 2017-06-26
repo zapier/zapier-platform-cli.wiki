@@ -2,6 +2,7 @@ In order to help ensure your success as a Zapier app developer, we've created a 
 
 * triggers / searches / actions
 * authentication methods
+* dynamic dropdowns
 * transpilers
 
 ...and more!
@@ -25,6 +26,10 @@ https://github.com/zapier/zapier-platform-example-app-search - `zapier init . --
 ### Create Example App
 
 https://github.com/zapier/zapier-platform-example-app-create - `zapier init . --template=create`
+
+### Dynamic Dropdown Example App
+
+https://github.com/zapier/zapier-platform-example-app-dynamic-dropdown
 
 ### Middleware Example App
 
