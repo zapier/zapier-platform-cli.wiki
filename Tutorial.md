@@ -1,3 +1,7 @@
+⚠️**NOTE**: While this tutorial is still mostly valid, we have a more complete version available [on the site](https://zapier.com/app/developer/start/introduction). This tutorial is no longer actively maintained. 
+
+---
+
 Welcome to the Zapier Platform! In this tutorial, we'll walk you through the process of building, testing, and pushing an example app to Zapier. We'll use a fake/mock API for recipes in this example, but for production Zapier apps, you'd want to connect to a real API.
 
 ### Installing the CLI
@@ -80,7 +84,15 @@ module.exports = {
     description: 'Trigger when a new recipe is added.'
   },
   operation: {
-    perform: listRecipes
+    perform: listRecipes,
+    sample: {
+      id: "1",
+      createdAt: 1471984289,
+      name: "name 1",
+      authorId: 63,
+      directions: "directions 1",
+      style: "style 1"
+    }
   }
 };
 ```
@@ -204,6 +216,14 @@ module.exports = {
       {key: 'style', type: 'string', required: false}
     ],
     perform: listRecipes
+    sample: {
+      id: "1",
+      createdAt: 1471984289,
+      name: "name 1",
+      authorId: 63,
+      directions: "directions 1",
+      style: "style 1"
+    }
   }
 };
 ```
