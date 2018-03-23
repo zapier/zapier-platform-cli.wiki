@@ -11,6 +11,12 @@ In order to help ensure your success as a Zapier app developer, we've created a 
 
 You can use them like this:
 
+### Comprehensive Apps
+
+https://github.com/zapier/zapier-platform-example-app-minimal - A minimal Zapier App
+
+https://github.com/zapier/zapier-platform-example-app-onedrive - A copy of the OneDrive Zapier App
+
 ### Resource Example App
 
 https://github.com/zapier/zapier-platform-example-app-resource - `zapier init . --template=resource`
