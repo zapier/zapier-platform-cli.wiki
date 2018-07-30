@@ -10,7 +10,7 @@ We currently plan to release CLI versions on the following dates (Mostly Mondays
 * ✅June 6 (`v6.1.0` | [changelog](https://github.com/zapier/zapier-platform-cli/blob/master/CHANGELOG.md#610))
 * ✅June 21 (`v7.0.0` | [changelog](https://github.com/zapier/zapier-platform-cli/blob/master/CHANGELOG.md#700))
 * ~July 2~ Engineering Retreat, no release
-* ✅July 19 (`v7.0.0` | [changelog](https://github.com/zapier/zapier-platform-cli/blob/master/CHANGELOG.md#710))
+* ✅July 19 (`v7.1.0` | [changelog](https://github.com/zapier/zapier-platform-cli/blob/master/CHANGELOG.md#710))
 * July 30
 * Around Aug 10 (pre-retreat)
 * ~Aug 27~ Post Summer Retreat
