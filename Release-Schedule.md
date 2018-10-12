@@ -16,11 +16,9 @@ We currently plan to release CLI versions on the following dates (Mostly Mondays
 * ~Aug 27~ Post Summer Retreat
 * ✅Sept 12 (`v7.2.1` | [changelog](https://github.com/zapier/zapier-platform-cli/blob/master/CHANGELOG.md#721))
 * ✅Sept 18 (`v7.2.2` | [changelog](https://github.com/zapier/zapier-platform-cli/blob/master/CHANGELOG.md#722))
-* Sept 24
-* Oct 8
-* Oct 22
-* Nov 5
-* Nov 19
-* ~Dec 3~ American Thanksgiving the week before (Nov 22), maybe no sprint this week?
-* Dec 17
-* ~Dec 27~ Year-end break, unlikely to release
+* Oct 16
+* Oct 30
+* Nov 13
+* ~Nov 27~ American Thanksgiving week (Nov 22), maybe no sprint this week?
+* Dec 11
+* ~Dec 25~ Year-end break, unlikely to release
