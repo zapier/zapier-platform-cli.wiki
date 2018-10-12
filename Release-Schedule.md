@@ -1,4 +1,4 @@
-We currently plan to release CLI versions on the following dates (Mostly Mondays), roughly corresponding with the ends of our internal sprints.
+We currently plan to release CLI versions on the following dates (Mostly Tuesdays), roughly corresponding with the ends of our internal sprints.
 
 ## 2018
 
