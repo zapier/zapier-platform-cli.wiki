@@ -45,6 +45,10 @@ https://github.com/zapier/zapier-platform-example-app-middleware - `zapier init 
 
 https://github.com/zapier/zapier-platform-example-app-basic-auth - `zapier init . --template=basic-auth`
 
+### Digest Auth Example App
+
+https://github.com/zapier/zapier-platform-example-app-digest-auth - `zapier init . --template=digest-auth`
+
 ### Custom Auth Example App
 
 https://github.com/zapier/zapier-platform-example-app-custom-auth - `zapier init . --template=custom-auth`
